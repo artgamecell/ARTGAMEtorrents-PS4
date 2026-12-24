@@ -10,7 +10,7 @@ Feito pela **Art Game – Manutenção em Vídeo Games**.
 
 ## ⬇️ Download
 
-**[Baixar ARTGAMEtorrents v1.16 (.pkg)](https://github.com/artgamecell/ARTGAMEtorrents-PS4/raw/main/download/ARTGAMEtorrents-v1.16.pkg)**
+**[Baixar ARTGAMEtorrents v1.17 (.pkg)](https://github.com/artgamecell/ARTGAMEtorrents-PS4/raw/main/download/ARTGAMEtorrents-v1.17.pkg)**
 
 O nome do arquivo traz o número da versão. Quando sair uma versão nova, ela aparece aqui no lugar desta.
 
@@ -23,7 +23,7 @@ O nome do arquivo traz o número da versão. Quando sair uma versão nova, ela a
 
 ## Como instalar o app
 
-1. Baixe o arquivo `ARTGAMEtorrents-v1.16.pkg` pelo link acima.
+1. Baixe o arquivo `ARTGAMEtorrents-v1.17.pkg` pelo link acima.
 2. Copie para o PS4, na pasta **`/data/pkg`**:
    - **Pelo FileZilla (FTP):** conecte no IP do PS4 (porta do FTP do seu desbloqueio, normalmente 2121),
      abra a pasta `/data/pkg` (crie se não existir) e arraste o arquivo para lá.
